@@ -1,0 +1,24 @@
+class Student:
+    def __init__(self,name,roll_no,marks):
+        self.name=name
+        self.roll_no=roll_no
+        self.__marks=marks
+        
+    def get_marks(self):
+        return self.__marks
+    
+    def set_marks(self,marks):
+            
+        if marks > 0 and marks < 100:
+            self.__marks=marks
+            print("Marks Added Successfully!")
+            
+        else:
+            print("Invalid Marks!")
+    
+    def student_info(self):
+        print("====Student Details====")
+        print("Name :",self.name)
+        print("Roll NO.".self.roll_no)
+        print("Marks :",)            
+     
