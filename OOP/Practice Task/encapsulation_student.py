@@ -9,7 +9,7 @@ class Student:
     
     def set_marks(self,marks):
             
-        if marks > 0 and marks < 100:
+        if marks >= 0 and marks <= 100:
             self.__marks=marks
             print("Marks Added Successfully!")
             
@@ -19,6 +19,16 @@ class Student:
     def student_info(self):
         print("====Student Details====")
         print("Name :",self.name)
-        print("Roll NO.".self.roll_no)
-        print("Marks :",)            
+        print("Roll NO.",self.roll_no)
+        print("Marks :",self.get_marks())
+        
+        
+s1=Student("Akash",81,95)
+s1.student_info()
+print()
+s2=Student("Priyanshu",80,95)
+s2.student_info()
+print()
+s3=Student("Mohit",79,90)   
+s3.student_info() 
      
