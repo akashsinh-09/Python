@@ -9,7 +9,7 @@ class Student:
     
     def set_marks(self,marks):
             
-        if marks > 0 and marks < 100:
+        if marks >= 0 and marks <= 100:
             self.__marks=marks
             print("Marks Added Successfully!")
             
@@ -21,7 +21,21 @@ class Student:
         print("Name :",self.name)
         print("Roll NO.",self.roll_no)
         print("Marks :",self.get_marks())
+<<<<<<< HEAD:OOP/encapsulation_student.py
     
     
 s1=Student("Akash",81,95) 
 s1.student_info()
+=======
+        
+        
+s1=Student("Akash",81,95)
+s1.student_info()
+print()
+s2=Student("Priyanshu",80,95)
+s2.student_info()
+print()
+s3=Student("Mohit",79,90)   
+s3.student_info() 
+     
+>>>>>>> e19a1af7a7d6f413413af5b9d5780491f83bf1b0:OOP/Practice Task/encapsulation_student.py
