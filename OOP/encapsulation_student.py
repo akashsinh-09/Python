@@ -19,6 +19,9 @@ class Student:
     def student_info(self):
         print("====Student Details====")
         print("Name :",self.name)
-        print("Roll NO.".self.roll_no)
-        print("Marks :",)            
-     
+        print("Roll NO.",self.roll_no)
+        print("Marks :",self.get_marks())
+    
+    
+s1=Student("Akash",81,95) 
+s1.student_info()
