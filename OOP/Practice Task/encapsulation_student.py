@@ -21,6 +21,12 @@ class Student:
         print("Name :",self.name)
         print("Roll NO.",self.roll_no)
         print("Marks :",self.get_marks())
+<<<<<<< HEAD:OOP/encapsulation_student.py
+    
+    
+s1=Student("Akash",81,95) 
+s1.student_info()
+=======
         
         
 s1=Student("Akash",81,95)
@@ -32,3 +38,4 @@ print()
 s3=Student("Mohit",79,90)   
 s3.student_info() 
      
+>>>>>>> e19a1af7a7d6f413413af5b9d5780491f83bf1b0:OOP/Practice Task/encapsulation_student.py
